@@ -1,3 +1,6 @@
+![alt text](image-1.png)
+
+
 # Quiz Game
 
 Um jogo de perguntas e respostas desenvolvido com Vue.js, consumindo uma API externa para obter perguntas de diferentes categorias.
